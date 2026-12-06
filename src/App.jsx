@@ -224,8 +224,6 @@ setRefreshKey((prev) => prev + 1);
       <h1>Student Assignment Tracker</h1>
 
       <h4> Welcome to Student Assignment Tracker! </h4>
-      <p> Student Assignment Tracker is currently in a work in progress,
-         and will be updated frequently in the future. </p>
       
       <div>
         <ul>
